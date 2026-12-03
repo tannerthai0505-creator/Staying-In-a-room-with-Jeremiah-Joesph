@@ -1,0 +1,1 @@
+I made this with the intent to create a game about staying in a room with Jeremiah Joseph, and building it with traits like secret endings and multiple options,and going through the areas of the room.
